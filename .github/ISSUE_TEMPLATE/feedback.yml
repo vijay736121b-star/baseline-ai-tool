@@ -1,0 +1,52 @@
+name: Feedback
+about: Share product feedback, workflow pain points, or improvement ideas for baseline-ai-tool.
+title: "[Feedback]: "
+labels: [feedback]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve baseline-ai-tool. Clear context helps us understand the workflow impact and prioritize the right automation improvements.
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow or task
+      description: What developer workflow, task, or handoff should be improved?
+      placeholder: Example: Summarizing Jira tickets before creating GitHub issues.
+    validations:
+      required: true
+  - type: textarea
+    id: tools
+    attributes:
+      label: Tools involved
+      description: Which tools, services, or integrations are part of this workflow?
+      placeholder: Example: GitHub, Jira, Slack, CI, internal docs.
+    validations:
+      required: true
+  - type: textarea
+    id: expected-outcome
+    attributes:
+      label: Expected outcome
+      description: What should baseline-ai-tool do differently or automate for you?
+      placeholder: Example: Create a draft pull request summary and post it to the team Slack channel.
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: How important is this feedback to your workflow?
+      options:
+        - Must-have
+        - Nice-to-have
+        - Exploratory idea
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add examples, blockers, error messages, screenshots, or links that clarify the feedback.
+      placeholder: Include reproduction steps for bugs or the productivity gain expected from a feature request.
+    validations:
+      required: false

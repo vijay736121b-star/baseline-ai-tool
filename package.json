@@ -1,0 +1,14 @@
+{
+  "name": "baseline-ai-tool",
+  "version": "0.1.0",
+  "description": "An AI-powered productivity tool that automates developer tasks and improves workflow efficiency.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
